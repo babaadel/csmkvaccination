@@ -33,7 +33,8 @@ def git(*args, binary=False):
 
 
 def load_config(path):
-    c = json.load(open(path, encoding='utf-8'))
+    with open(path, encoding='utf-8') as fh:
+        c = json.load(fh)
     c = {k: c.get(k) for k in KEYS}
     missing = [k for k, v in c.items() if not v]
     if missing:
