@@ -1,0 +1,9 @@
+{
+  "_note": "Configuration PUBLIQUE du projet Firebase de PRODUCTION (propriétaire). Ce ne sont pas des secrets. Ne jamais ajouter ici de mot de passe ni de clé privée.",
+  "apiKey": "AIzaSyBWbnctapOWw3dGZKmclDtx7HikxcrfRAE",
+  "authDomain": "csmkvaccinations.firebaseapp.com",
+  "projectId": "csmkvaccinations",
+  "storageBucket": "csmkvaccinations.firebasestorage.app",
+  "messagingSenderId": "946522238599",
+  "appId": "1:946522238599:web:9be5e766ebccaedccb5222"
+}
